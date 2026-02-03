@@ -1,0 +1,17 @@
+{
+  "53369ad2-8f8a-440a-aeb1-c7d35129399f": {
+    "id": "53369ad2-8f8a-440a-aeb1-c7d35129399f",
+    "email": "demo@example.com",
+    "name": "Demo User"
+  },
+  "9e9e845b-97d9-447a-953e-0840ed96b783": {
+    "id": "9e9e845b-97d9-447a-953e-0840ed96b783",
+    "email": "admin@example.com",
+    "name": "Admin User"
+  },
+  "c0fa3d0d-1f61-4335-a2d9-797a6be4be09": {
+    "id": "c0fa3d0d-1f61-4335-a2d9-797a6be4be09",
+    "email": "test@example.com",
+    "name": "Test User"
+  }
+}

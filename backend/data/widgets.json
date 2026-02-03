@@ -1,0 +1,57 @@
+{
+  "53369ad2-8f8a-440a-aeb1-c7d35129399f": {
+    "userId": "53369ad2-8f8a-440a-aeb1-c7d35129399f",
+    "widgets": [
+      {
+        "id": "114032d5-eb83-472e-8864-d4bfb29f68a9",
+        "order": 0,
+        "type": "text",
+        "settings": {
+          "title": "Welcome",
+          "content": "This is a customizable text widget. Edit the content in settings.",
+          "fontSize": 16,
+          "textColor": "#1f2937",
+          "backgroundColor": "#ffffff"
+        }
+      },
+      {
+        "id": "d3d1707d-8a89-4249-b962-369bd1c818c1",
+        "order": 1,
+        "type": "text",
+        "settings": {
+          "title": "Welcome",
+          "content": "This is a customizable text widget. Edit the content in settings.",
+          "fontSize": 16,
+          "textColor": "#1f2937",
+          "backgroundColor": "#ffffff"
+        }
+      },
+      {
+        "id": "48113d8c-efef-4261-a82b-473d5ab655f2",
+        "order": 2,
+        "type": "text",
+        "settings": {
+          "title": "Welcome",
+          "content": "This is a customizable text widget. Edit the content in settings.",
+          "fontSize": 16,
+          "textColor": "#1f2937",
+          "backgroundColor": "#ffffff"
+        }
+      },
+      {
+        "id": "1cf53714-b2f6-4632-9054-02a45e830c36",
+        "order": 3,
+        "type": "counter",
+        "settings": {
+          "title": "Counter",
+          "value": 4,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "color": "#3b82f6"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-03T11:18:24.060Z"
+  }
+}
